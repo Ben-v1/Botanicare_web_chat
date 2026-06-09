@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    container_name: aura-verde-gemini-rag
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Verde | Perfumaria & Presentes</title>
+    <meta
+      name="description"
+      content="E-commerce fictício de perfumaria e cosméticos com chatbot Gemini RAG."
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#topo" aria-label="Aura Verde">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" role="img">
+            <path d="M8 28c13-1 22-10 25-22 6 15-1 30-18 31-5 0-8-3-7-9Z" />
+            <path d="M11 29c6-7 13-13 22-21" />
+            <path d="M17 24c-1-6 1-10 6-14" />
+          </svg>
+        </span>
+        <span>
+          <strong>Aura Verde</strong>
+          <small>perfumaria & cuidado</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#perfumes">Perfumes</a>
+        <a href="#presentes">Presentes</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#footer">Contato</a>
+      </nav>
+    </header>
+
+    <main id="topo">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Coleção botânica • edição presenteável</p>
+          <h1>Fragrâncias que parecem escolhidas com carinho.</h1>
+          <p class="hero-text">
+            Um e-commerce fictício de beleza com atendimento inteligente, fontes em PDF e linguagem de consultora real.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#presentes">Ver sugestões</a>
+            <button class="ghost-button" data-open-chat>Falar com a Bella</button>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Produto em destaque">
+          <div class="bottle-shape">
+            <span></span>
+          </div>
+          <div class="product-note">
+            <span>Mais presenteável</span>
+            <strong>Aurora Floral</strong>
+            <p>floral confortável com bergamota, jasmim e musk.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell trust-row" aria-label="Diferenciais">
+        <article>
+          <strong>Entrega clara</strong>
+          <span>Prazos e frete explicados sem complicar.</span>
+        </article>
+        <article>
+          <strong>Escolha guiada</strong>
+          <span>A Bella recomenda por ocasião, estilo e intensidade.</span>
+        </article>
+        <article>
+          <strong>Fontes reais</strong>
+          <span>O chatbot consulta PDFs indexados com RAG.</span>
+        </article>
+      </section>
+
+      <section class="section-shell split-section" id="perfumes">
+        <div>
+          <p class="eyebrow">Perfumaria</p>
+          <h2>Perfumes para diferentes momentos do dia.</h2>
+          <p>
+            A vitrine combina descrições mais naturais, cartões de produto e uma experiência menos artificial para o visitante.
+          </p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <span class="tag">Floral confortável</span>
+            <h3>Aurora Floral</h3>
+            <p>Bergamota, jasmim, peônia e musk.</p>
+          </article>
+          <article class="product-card">
+            <span class="tag">Leve e fresco</span>
+            <h3>Jardim Solar</h3>
+            <p>Flor de laranjeira, chá branco e baunilha suave.</p>
+          </article>
+          <article class="product-card">
+            <span class="tag">Marcante</span>
+            <h3>Noite Verde</h3>
+            <p>Sândalo, vetiver, folhas verdes e âmbar.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell gift-section" id="presentes">
+        <p class="eyebrow">Presentes</p>
+        <h2>Kits com cara de cuidado.</h2>
+        <div class="gift-grid">
+          <article>
+            <h3>Kit Presente Aurora</h3>
+            <p>Para quem quer uma escolha elegante e segura.</p>
+          </article>
+          <article>
+            <h3>Kit Banho Jardim Solar</h3>
+            <p>Para rotina de banho, body splash e cuidado leve.</p>
+          </article>
+          <article>
+            <h3>Kit Mini Descobertas</h3>
+            <p>Para cliente indeciso ou primeira compra.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell experience" id="experiencia">
+        <div class="experience-card">
+          <p class="eyebrow">IA aplicada ao comércio</p>
+          <h2>Chatbot com RAG, fontes e avaliação.</h2>
+          <p>
+            A Bella responde usando os PDFs indexados da loja. Quando encontra trechos relevantes, mostra as fontes consultadas para aumentar confiança.
+          </p>
+          <ul>
+            <li>Busca semântica com embeddings Gemini.</li>
+            <li>Índice vetorial FAISS salvo localmente.</li>
+            <li>Respostas humanizadas com fonte, página e trecho.</li>
+            <li>Script de avaliação para medir cobertura das respostas.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <button class="chat-launcher" aria-label="Abrir chat" data-open-chat>
+      <span class="launcher-leaf" aria-hidden="true">✦</span>
+      <span class="launcher-text">Bella</span>
+    </button>
+
+    <section class="chat-widget" aria-label="Chat da Bella" data-chat-widget hidden>
+      <header class="chat-header">
+        <div class="assistant-avatar" aria-hidden="true">
+          <svg viewBox="0 0 42 42">
+            <path d="M8 28c13-1 22-10 25-22 6 15-1 30-18 31-5 0-8-3-7-9Z" />
+            <path d="M11 29c6-7 13-13 22-21" />
+          </svg>
+        </div>
+        <div>
+          <strong>Bella</strong>
+          <span>Consultora virtual Aura Verde</span>
+        </div>
+        <button class="icon-button" aria-label="Fechar chat" data-close-chat>×</button>
+      </header>
+
+      <div class="quick-actions" aria-label="Perguntas rápidas">
+        <button data-question="Qual produto você recomenda para presente?">Presente</button>
+        <button data-question="Quero um perfume floral para o dia a dia.">Perfume floral</button>
+        <button data-question="Como funciona a política de trocas?">Trocas</button>
+      </div>
+
+      <div class="chat-messages" data-chat-messages>
+        <div class="message assistant">
+          <p>Oi! Eu sou a Bella. Me conte o que você procura e eu te ajudo a escolher com calma.</p>
+          <p class="message-hint">Posso falar sobre perfumes, kits, presentes, frete, trocas e cuidados.</p>
+        </div>
+      </div>
+
+      <form class="chat-form" data-chat-form>
+        <input
+          type="text"
+          name="message"
+          autocomplete="off"
+          placeholder="Digite sua pergunta..."
+          aria-label="Digite sua pergunta"
+          required
+        />
+        <button type="submit" aria-label="Enviar pergunta">→</button>
+      </form>
+    </section>
+
+    <footer class="site-footer" id="footer">
+      <span>© 2026 Brenno Gomes</span>
+      <span>Projeto fictício para portfólio de IA aplicada ao e-commerce.</span>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Qual produto você recomenda para presente?",
+    "expected_keywords": [
+      "Kit Presente Aurora",
+      "Aurora Floral",
+      "presente"
+    ]
+  },
+  {
+    "question": "Quero um perfume floral e confortável para o dia a dia.",
+    "expected_keywords": [
+      "Aurora Floral",
+      "bergamota",
+      "jasmim"
+    ]
+  },
+  {
+    "question": "Qual é a política de troca?",
+    "expected_keywords": [
+      "7 dias",
+      "embalagem original",
+      "nota fiscal"
+    ]
+  },
+  {
+    "question": "Tem frete grátis?",
+    "expected_keywords": [
+      "R$ 199",
+      "capitais",
+      "carrinho"
+    ]
+  },
+  {
+    "question": "O que fazer se um produto causar irritação?",
+    "expected_keywords": [
+      "interromper o uso",
+      "profissional de saúde",
+      "orientação"
+    ]
+  }
+]
